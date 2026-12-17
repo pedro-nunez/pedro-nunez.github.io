@@ -416,10 +416,10 @@ sections:
 
     - name: "10th Pacific Rim Conference on Mathematics"
       type: conference
-      institution: "Universidad Complutense de Madrid"
-      location: "Madrid, Spain"
-      lat: 40.4168
-      lon: -3.7038
+      institution: "Academia Sinica"
+      location: "Taipei, Taiwan"
+      lat: 25.0330
+      lon: 121.5654
       start_date: 2026-06-15
       end_date: 2026-06-19
       status: past
@@ -427,10 +427,10 @@ sections:
 
     - name: "Topological and Geometric Deep Learning: Theory, Methods, and Applications"
       type: workshop
-      institution: "Academia Sinica"
-      location: "Taipei, Taiwan"
-      lat: 25.0330
-      lon: 121.5654
+      institution: "Universidad Complutense de Madrid"
+      location: "Madrid, Spain"
+      lat: 40.4168
+      lon: -3.7038
       start_date: 2026-05-11
       end_date: 2026-05-14
       status: past
